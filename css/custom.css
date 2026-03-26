@@ -1,0 +1,61 @@
+:root {
+  /* Background color */
+  --color-bg: #e7e9e6;
+
+  /* Header background color */
+  --color-head-bg: #50907e;
+
+  /* Logotype */
+  --color-logotype-bg: #3c675e;
+  --color-text-logotype: #fff;
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: #28373f;
+  /* Links */
+  --color-link-bg: #d12227;
+  --color-link-hover: #fff;
+  --color-link-active: #99958f;
+  --border-radius-links: 1px;
+
+  /* Headlines (size)*/
+  --font-h1-size: 1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --font-sub1-size: 1rem;
+
+  /* Headlines (color) */
+  --color-headline-bg: #50907e;
+
+  /* Tekst */
+  --color-text: #000;
+  --color-text-inverted: #ffffff;
+
+  /* Andet tekst */
+  --followup-text-size: 1rem;
+
+  /*  Margins */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: #88d3be;
+  --color-card-bg-inverted: #50907e;
+  --color-cta-card-bg: #847f7e;
+  --color-cta-card-bg-inverted: #c0bfb9;
+
+  /* Fonts & font weights*/
+  --font-family-sans: ui-sans-serif;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 300;
+  --font-weight-light: 200;
+
+  /* Infographics background colors*/
+  --color-info-bg: #beddd4;
+}
