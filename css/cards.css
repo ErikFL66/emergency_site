@@ -32,11 +32,12 @@
   object-fit: cover;
 }
 .news_card {
-  background-color: var(--color-card-bg);
+  background-color: var(--color-info-bg);
   display: grid;
   gap: 0.4rem;
   padding: 1rem 0;
   height: minmax(300px, min-content);
+  border-radius: 15px;
 }
 .news_card:nth-child(2n) {
   background-color: var(--color-card-bg-inverted);
@@ -59,6 +60,7 @@
   text-align: center;
   line-height: 1rem;
   padding: calc(1.1rem / 1.5) 0 calc(1.1rem / 2) 0;
+  margin-bottom: 1rem;
 }
 .news_card:first-child {
   border-radius: var(--border-radius) var(--border-radius) 0 0;

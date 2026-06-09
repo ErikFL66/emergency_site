@@ -18,6 +18,36 @@ main {
 #instruction main {
   grid-template-rows: min-content min-content min-content 1fr min-content;
 }
+
+#frontpage main {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+
+#frontpage main > * {
+  grid-column: 2/3;
+}
+#frontpage .fullwith {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+
+#frontpage .fullwidth > * {
+  grid-column: 2/3;
+}
+
+#instruction main,
+#register main {
+  display: grid;
+  row-gap: 1rem;
+}
+
+#instruction main > *:not(:first-child),
+#register main > *:not(:first-child) {
+  margin: 0 1rem;
+}
+
 /* LAYOUT FOR HEADER AND FOOTER */
 footer {
   display: grid;
@@ -68,5 +98,11 @@ footer ul {
 
   h1 {
     grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1200px) {
+  .info-graphic {
+    height: fit-content;
   }
 }
