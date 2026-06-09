@@ -10,6 +10,10 @@
   border-radius: 0;
   margin: 60px auto 80px auto;
 }
+
+.info-graphic svg {
+  width: 100%;
+}
 .info-text h2 {
   line-height: 3rem;
   text-align: center;
@@ -39,4 +43,25 @@
 }
 .info-box:nth-of-type(2n) {
   background-color: var(--color-card-bg-inverted);
+}
+
+.fadeIn {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.hide {
+  visibility: hidden;
+}
+
+aside > img {
+  width: 100%;
 }

@@ -1,21 +1,23 @@
 :root {
+  color-scheme: light dark;
+
   /* Background color */
-  --color-bg: #e7e9e6;
+  --color-bg: light-dark(#e7e9e6, #14272e);
 
   /* Header background color */
-  --color-head-bg: #50907e;
+  --color-head-bg: light-dark(#50907e, #20373f);
 
   /* Logotype */
-  --color-logotype-bg: #3c675e;
-  --color-text-logotype: #fff;
+  --color-logotype-bg: light-dark(#3c675e, #2e454e);
+  --color-text-logotype: light-dark (#fff, #f3f3f3);
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #28373f;
+  --color-menu-bg: light-dark(#28373f, #20373f);
   /* Links */
-  --color-link-bg: #d12227;
-  --color-link-hover: #fff;
-  --color-link-active: #99958f;
+  --color-link-bg: #ecf674;
+  --color-link-hover: light-dark(#fd4c85, #fd4c85);
+  --color-link-active: light-dark(#99958f);
   --border-radius-links: 1px;
 
   /* Headlines (size)*/
@@ -31,8 +33,9 @@
   --color-headline-bg: #50907e;
 
   /* Tekst */
-  --color-text: #000;
-  --color-text-inverted: #ffffff;
+  --color-text: light-dark (#000, #f3f3f3);
+  --color-text-link: #000;
+  --color-text-inverted: light-dark (#ffffff, #000);
 
   /* Andet tekst */
   --followup-text-size: 1rem;
@@ -44,10 +47,10 @@
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #88d3be;
-  --color-card-bg-inverted: #50907e;
-  --color-cta-card-bg: #847f7e;
-  --color-cta-card-bg-inverted: #c0bfb9;
+  --color-card-bg: light-dark (#88d3be, #2e454e);
+  --color-card-bg-inverted: light-dark (#50907e, #20373f);
+  --color-cta-card-bg: light-dark (#847f7e);
+  --color-cta-card-bg-inverted: light-dark (#c0bfb9);
 
   /* Fonts & font weights*/
   --font-family-sans: ui-sans-serif;
@@ -57,5 +60,18 @@
   --font-weight-light: 200;
 
   /* Infographics background colors*/
-  --color-info-bg: #beddd4;
+  /*************************!!FIX DEN HER FARVER VIRKER IKKE!!**************************/
+  --color-info-bg: light-dark(#beddd4, #2e454e);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+.toggle-btn {
+  cursor: pointer;
 }

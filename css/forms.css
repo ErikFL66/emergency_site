@@ -25,8 +25,146 @@
   margin: 0 clamp(1rem, 10%, 7rem);
 }
 #form-summary p {
-  font-size: 0.8rem;
+  font-size: 1rem;
   line-height: 1.3;
   margin: 0 0 1.2rem 0;
   padding: 0;
 }
+
+input {
+  border: 1px solid grey;
+  border-radius: 8px;
+  padding: 3px;
+  box-shadow: 0px 1px 1px grey;
+  margin-block: 3px;
+  margin-bottom: 0.3rem;
+}
+textarea {
+  margin-bottom: 0.3rem;
+}
+select {
+  margin-bottom: 0.3rem;
+}
+
+.error-message {
+  color: var(--color-link-hover);
+  display: none;
+}
+
+form {
+  accent-color: black;
+}
+.form_group:has(:required) {
+  label::after {
+    content: " *";
+
+    color: var(--color-link-hover);
+  }
+}
+
+.form_group:has(:user-invalid) {
+  input {
+    outline: 3px solid var(--color-link-hover);
+
+    border-color: var(--color-link-hover);
+  }
+  textarea {
+    outline: 3px solid var(--color-link-hover);
+
+    border-color: var(--color-link-hover);
+  }
+  .error-message {
+    display: block;
+  }
+}
+
+.form_group:has(:user-valid) {
+  input {
+    outline: 3px solid greenyellow;
+
+    border-color: greenyellow;
+  }
+}
+
+#kontakt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.signup-btn {
+  height: 2rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  margin-inline: 0rem;
+  padding-inline: 2rem;
+  background-color: var(--color-link-bg);
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+.signup-btn-hover {
+  background-color: var(--color-link-hover);
+}
+.formp {
+  margin-bottom: 1rem;
+}
+
+label:has(input) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form_group {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  padding: 0.5rem;
+}
+label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+legend {
+  font-weight: bold;
+}
+fieldset {
+  margin-block: 2rem;
+}
+/* 
+form {
+  accent-color: black;
+  
+}
+
+button {
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+  margin-block: 10px;
+  font-weight: bold;
+}
+.error-message {
+  color: red;
+}
+
+label {
+  font-weight: bold;
+}
+:focus-visible {
+  outline: 2px solid green;
+}
+
+button:hover {
+  background-color: grey;
+}
+
+button:active {
+  background-color: red;
+  scale: 0.98;
+} */
